@@ -1,0 +1,317 @@
+{
+  "libros": [
+    {
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "anio": 1967,
+      "categorias": [
+        "novela",
+        "realismo mágico"
+      ],
+      "stock": 4,
+      "editor_id": "sudamericana",
+      "editorial": {
+        "nombre": "Sudamericana",
+        "pais": "Argentina"
+      },
+      "reseñas": [
+        {
+          "usuario": "juan",
+          "puntos": 5
+        },
+        {
+          "usuario": "ana",
+          "puntos": 4
+        }
+      ],
+      "isbn": "9780000000002"
+    },
+    {
+      "titulo": "Don Quijote",
+      "autor": "Cervantes",
+      "anio": 1605,
+      "categorias": [
+        "clásico"
+      ],
+      "stock": 2,
+      "isbn": "9780000000019"
+    },
+    {
+      "titulo": "La ciudad y los perros",
+      "autor": "Mario Vargas Llosa",
+      "anio": 1963,
+      "categorias": [
+        "novela"
+      ],
+      "stock": 3
+    },
+    {
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "anio": 1949,
+      "prestado": true,
+      "editorial": {
+        "nombre": "Secker & Warburg",
+        "pais": "Reino Unido"
+      },
+      "categorias": [
+        "distopía",
+        "ciencia ficción",
+        "política"
+      ],
+      "stock": 1,
+      "editor_id": "secker-warburg"
+    },
+    {
+      "titulo": "Fahrenheit 451",
+      "autor": "Ray Bradbury",
+      "anio": 1953,
+      "prestado": false,
+      "editorial": {
+        "nombre": "Ballantine Books",
+        "pais": "EE.UU."
+      },
+      "categorias": [
+        "ciencia ficción",
+        "distopía"
+      ],
+      "stock": 1,
+      "editor_id": "ballantine"
+    },
+    {
+      "titulo": "El nombre del viento",
+      "autor": "Patrick Rothfuss",
+      "anio": 2007,
+      "prestado": true,
+      "categorias": [
+        "fantasía",
+        "aventura"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "Dune",
+      "autor": "Frank Herbert",
+      "anio": 1965,
+      "prestado": false,
+      "editorial": {
+        "nombre": "Chilton Books",
+        "pais": "EE.UU."
+      },
+      "categorias": [
+        "ciencia ficción",
+        "política",
+        "religión"
+      ],
+      "stock": 1,
+      "editor_id": "chilton"
+    },
+    {
+      "titulo": "Orgullo y prejuicio",
+      "autor": "Jane Austen",
+      "anio": 1813,
+      "prestado": false,
+      "categorias": [
+        "romance",
+        "clásico"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "El resplandor",
+      "autor": "Stephen King",
+      "anio": 1977,
+      "prestado": true,
+      "categorias": [
+        "terror",
+        "suspense"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "Neuromante",
+      "autor": "William Gibson",
+      "anio": 1984,
+      "prestado": false,
+      "categorias": [
+        "ciencia ficción",
+        "ciberpunk"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "Crónicas marcianas",
+      "autor": "Ray Bradbury",
+      "anio": 1950,
+      "prestado": true,
+      "categorias": [
+        "ciencia ficción",
+        "cuentos"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "anio": 1967,
+      "prestado": false,
+      "editorial": {
+        "nombre": "Sudamericana",
+        "pais": "Argentina"
+      },
+      "categorias": [
+        "realismo mágico",
+        "novela"
+      ],
+      "stock": 1,
+      "editor_id": "sudamericana"
+    },
+    {
+      "titulo": "El código Da Vinci",
+      "autor": "Dan Brown",
+      "anio": 2003,
+      "prestado": true,
+      "categorias": [
+        "misterio",
+        "thriller"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "Matar un ruiseñor",
+      "autor": "Harper Lee",
+      "anio": 1960,
+      "prestado": false,
+      "categorias": [
+        "drama",
+        "clásico"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "La ladrona de libros",
+      "autor": "Markus Zusak",
+      "anio": 2005,
+      "prestado": true,
+      "categorias": [
+        "histórica",
+        "drama"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "Fundación",
+      "autor": "Isaac Asimov",
+      "anio": 1951,
+      "prestado": false,
+      "categorias": [
+        "ciencia ficción",
+        "space opera"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "El hobbit",
+      "autor": "J.R.R. Tolkien",
+      "anio": 1937,
+      "prestado": true,
+      "categorias": [
+        "fantasía",
+        "aventura"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "Rebelión en la granja",
+      "autor": "George Orwell",
+      "anio": 1945,
+      "prestado": false,
+      "categorias": [
+        "satira",
+        "política",
+        "clásico"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "El perfume",
+      "autor": "Patrick Süskind",
+      "anio": 1985,
+      "prestado": true,
+      "categorias": [
+        "histórica",
+        "drama",
+        "misterio"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "Sapiens: De animales a dioses",
+      "autor": "Yuval Noah Harari",
+      "anio": 2011,
+      "prestado": false,
+      "categorias": [
+        "ensayo",
+        "historia",
+        "no ficción"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "El alquimista",
+      "autor": "Paulo Coelho",
+      "anio": 1988,
+      "prestado": true,
+      "categorias": [
+        "filosófica",
+        "aventura"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "Blade Runner (¿Sueñan los androides con ovejas eléctricas?)",
+      "autor": "Philip K. Dick",
+      "anio": 1968,
+      "prestado": false,
+      "categorias": [
+        "ciencia ficción",
+        "filosófica"
+      ],
+      "stock": 1
+    },
+    {
+      "titulo": "Cumbres borrascosas",
+      "autor": "Emily Brontë",
+      "anio": 1847,
+      "prestado": true,
+      "categorias": [
+        "romance",
+        "gótico",
+        "clásico"
+      ],
+      "stock": 1
+    }
+  ],
+  "editores": [
+    {
+      "_id": "sudamericana",
+      "nombre": "Sudamericana",
+      "pais": "Argentina"
+    },
+    {
+      "_id": "secker-warburg",
+      "nombre": "Secker & Warburg",
+      "pais": "Reino Unido"
+    },
+    {
+      "_id": "chilton",
+      "nombre": "Chilton Books",
+      "pais": "EE.UU."
+    },
+    {
+      "_id": "ballantine",
+      "nombre": "Ballantine Books",
+      "pais": "EE.UU."
+    }
+  ]
+}
