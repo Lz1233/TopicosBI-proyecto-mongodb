@@ -4,7 +4,7 @@ from pathlib import Path
 
 SCRIPTS = {
     3: "connect.py",
-    4: "collections.py",
+    4: "crear_colecciones.py",
     5: "inserts.py",
     6: "reads.py",
     7: "updates.py",
