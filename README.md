@@ -30,7 +30,7 @@ El pipeline recibe `PUNTO` y `REVISION`. Cada build recupera el commit de ese pu
 
 ## Evidencias
 
-Cada punto tiene tres capturas de pantalla completa con el código y su ejecución local, el commit en GitHub y el resultado en Jenkins.
+Cada punto tiene tres capturas de pantalla completa. La primera muestra el código y su ejecución en la terminal integrada de VS Code, la segunda muestra el commit en GitHub y la tercera el resultado en Jenkins.
 
 | Punto | Commit | Build de Jenkins | Capturas |
 | --- | --- | --- | --- |
